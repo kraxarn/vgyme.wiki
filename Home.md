@@ -5,3 +5,4 @@
 * Share menu is missing
 * Update date always shows as '0000-00-00'
 * Upload page says 'vgyme settings'
+* 'no image' image is non-final
