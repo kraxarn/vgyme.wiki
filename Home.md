@@ -6,3 +6,4 @@
 * Update date always shows as '0000-00-00'
 * Upload page says 'vgyme settings'
 * 'no image' image is non-final
+* 'user key' description doesn't update after entering key
