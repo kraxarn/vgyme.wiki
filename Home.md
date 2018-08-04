@@ -9,6 +9,7 @@
 * Selecting an non-image makes the 'no image' image disappear
 * Pressing 'upload' when no image is selected gets it stuck at 'uploading...'
 * No animations for page transitions
+* GIF files aren't supported
 
 # Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
