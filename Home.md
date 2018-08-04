@@ -8,3 +8,4 @@
 * 'no image' image is non-final
 * 'user key' description doesn't update after entering key
 * Fix crash when uploading
+* Back button doesn’t go back when on upload image page
