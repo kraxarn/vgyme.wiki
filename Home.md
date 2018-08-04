@@ -8,7 +8,7 @@
 * Back button doesn’t go back when on upload image page
 * When uploading, button just says 'Uploading...' instead of showing progress
 
-# Fixed issues
+# Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
 * ~~Upload page says 'vgyme settings'~~ _Fixed in 1.0.1_
 * ~~Update date always shows as '0000-00-00'~~ _Fixed in 1.0.1_
