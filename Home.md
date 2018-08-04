@@ -7,7 +7,7 @@
 * 'user key' description doesn't update after entering key
 * Back button doesn’t go back when on upload image page
 * When uploading, button just says 'Uploading...' instead of showing progress
-* Attempting to upload an non-image makes the 'no image' image disappear
+* Selecting an non-image makes the 'no image' image disappear
 * Pressing 'upload' when no image is selected gets it stuck at 'uploading...'
 
 # Fixed Issues
