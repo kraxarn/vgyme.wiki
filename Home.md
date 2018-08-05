@@ -3,6 +3,8 @@
 * Icon is non-final
 * 'user key' description doesn't update after entering key
 * No animations for page transitions
+* Change app name to 'vgy.me'
+* Change last update date
 
 # Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
