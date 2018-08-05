@@ -1,7 +1,6 @@
 # Known Issues
 * Errors aren't handled very well
 * Icon is non-final
-* 'user key' description doesn't update after entering key
 * No animations for page transitions
 * Change app name to 'vgy.me'
 * Change last update date
@@ -16,6 +15,7 @@
 * ~~Pressing 'upload' when no image is selected gets it stuck at 'uploading...'~~ _Fixed in 1.0.2_
 * ~~Share menu is missing~~ _Fixed in 1.1_
 * ~~Pressing back on settings page doesn't close the app~~ _Fixed in 1.1_
+* ~~'user key' description doesn't update after entering key~~ _Fixed in 1.1_
 
 # Issues likely not being fixed
 * GIF files aren't supported _(Issues with image compression)_
