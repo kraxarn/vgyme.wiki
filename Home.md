@@ -1,12 +1,8 @@
 # Known Issues
 * Errors aren't handled very well
 * Icon is non-final
-* Share menu is missing
-* 'no image' image is non-final
 * 'user key' description doesn't update after entering key
-* When uploading, button just says 'Uploading...' instead of showing progress
 * No animations for page transitions
-* GIF files aren't supported
 
 # Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
@@ -16,3 +12,8 @@
 * ~~Every image gets uploaded as a png~~ _Fixed in 1.0.2_
 * ~~Selecting an non-image makes the 'no image' image disappear~~ _Fixed in 1.0.2_
 * ~~Pressing 'upload' when no image is selected gets it stuck at 'uploading...'~~ _Fixed in 1.0.2_
+* ~~Share menu is missing~~ _Fixed in 1.1_
+
+# Issues likely not being fixed
+* GIF files aren't supported _(Issues with image compression)_
+* When uploading, no progress is shown _(Most of the time is spent by vgy.me)_
