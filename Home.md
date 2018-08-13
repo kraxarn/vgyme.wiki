@@ -3,7 +3,7 @@
 * Icon is non-final
 * No animations for page transitions
 * Change app name to 'vgy.me'
-* Change last update date
+* No dark theme
 
 # Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
@@ -16,6 +16,7 @@
 * ~~Share menu is missing~~ _Fixed in 1.1_
 * ~~Pressing back on settings page doesn't close the app~~ _Fixed in 1.1_
 * ~~'user key' description doesn't update after entering key~~ _Fixed in 1.1_
+* ~~Change last update date~~ _Fixed in 1.1_
 
 # Issues likely not being fixed
 * GIF files aren't supported _(Issues with image compression)_
