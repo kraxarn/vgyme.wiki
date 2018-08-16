@@ -4,6 +4,8 @@
 * No animations for page transitions
 * Change app name to 'vgy.me'
 * No dark theme
+* No way to set compression quality
+* No way to set timeout
 
 # Fixed Issues
 * ~~Fix crash when uploading~~ _Fixed in 1.0.1_
